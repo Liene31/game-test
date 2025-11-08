@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Unity Web Player | WebTutorial1</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- MENU -->
+    <div id="menu" class="menu">
+      <h1>Game Balance</h1>
+      <p>Click below to begin your adventure!</p>
+      <button id="start-btn" class="start-btn">Play</button>
+    </div>
+
+    <!-- GAME PLAY CONTAINER -->
+    <div id="game-play-container" class="game-play-container">
+      <canvas
+        id="unity-canvas"
+        width="960"
+        height="600"
+        tabindex="-1"
+        style="width: 960px; height: 600px; background: #231f20"
+      >
+      </canvas>
+    </div>
+
+    <!-- UNITY LOADER (always first) -->
+    <script src="Build/www_cockpit.loader.js"></script>
+    <!-- JS -->
+    <script src="./script.js"></script>
+  </body>
+</html>
